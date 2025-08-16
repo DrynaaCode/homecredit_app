@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+scikit-learn
+pydantic
+python-dotenv
+joblib
+pandas
+Flask
